@@ -1,0 +1,163 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Hero Section */
+.hero{
+    background:url("banner.png");
+    background-size:cover;
+    background-position:center;
+    height:450px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.6);
+    padding:30px;
+    border-radius:10px;
+    color:white;
+}
+
+.overlay h1{
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+.overlay p{
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#0077b6;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#023e8a;
+}
+
+/* Sections */
+section{
+    padding:60px 80px;
+}
+
+h2{
+    color:#0077b6;
+    margin-bottom:20px;
+}
+
+/* Projects */
+.projects{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:260px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* Impact */
+.impact{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.impact-box{
+    background:#0077b6;
+    color:white;
+    padding:25px;
+    border-radius:10px;
+    width:220px;
+    text-align:center;
+}
+
+/* Gallery */
+.gallery-container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.gallery img{
+    width:350px;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* CTA */
+.cta{
+    text-align:center;
+    background:#caf0f8;
+}
+
+.cta button{
+    padding:12px 25px;
+    margin:10px;
+    border:none;
+    border-radius:5px;
+    background:#0077b6;
+    color:white;
+    cursor:pointer;
+}
+
+.cta button:hover{
+    background:#023e8a;
+}
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    section{
+        padding:30px;
+    }
+
+    .overlay h1{
+        font-size:35px;
+    }
+
+    .overlay p{
+        font-size:18px;
+    }
+
+    .gallery img{
+        width:100%;
+    }
+}
